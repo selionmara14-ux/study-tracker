@@ -1,1 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Study Planner</title>
+</head>
+<body>
+
+  <header>
+    <h1>My Study Planner</h1>
+    <p>A simple place to plan my week and keep track of my goals.</p>
+
+    <nav>
+      <a href="#goals">Goals</a>
+      <a href="#week">My Week</a>
+      <a href="#notes">Notes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome</h2>
+      <p>I can use this page to plan any subject, activity, or project.</p>
+    </section>
+
+    <section id="goals">
+      <h2>My Goals</h2>
+      <p>What would I like to do?</p>
+
+      <form>
+        <p>
+          <label for="goal1">First goal:</label>
+          <input type="text" id="goal1" name="goal1" placeholder="Write a goal">
+        </p>
+
+        <p>
+          <label for="goal2">Second goal:</label>
+          <input type="text" id="goal2" name="goal2" placeholder="Write a goal">
+        </p>
+
+        <p>
+          <label for="goal3">Third goal:</label>
+          <input type="text" id="goal3" name="goal3" placeholder="Write a goal">
+        </p>
+
+        <p>
+          <input type="checkbox" id="finished" name="finished">
+          <label for="finished">I finished my goals</label>
+        </p>
+      </form>
+    </section>
+
+    <section id="week">
+      <h2>My Week</h2>
+      <p>I can add my own plans and times.</p>
+
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>My plan</th>
+          <th>Time</th>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td><input type="text" name="sunday-plan" aria-label="Sunday plan"></td>
+          <td><input type="text" name="sunday-time" aria-label="Sunday time"></td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td><input type="text" name="monday-plan" aria-label="Monday plan"></td>
+          <td><input type="text" name="monday-time" aria-label="Monday time"></td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td><input type="text" name="tuesday-plan" aria-label="Tuesday plan"></td>
+          <td><input type="text" name="tuesday-time" aria-label="Tuesday time"></td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td><input type="text" name="wednesday-plan" aria-label="Wednesday plan"></td>
+          <td><input type="text" name="wednesday-time" aria-label="Wednesday time"></td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td><input type="text" name="thursday-plan" aria-label="Thursday plan"></td>
+          <td><input type="text" name="thursday-time" aria-label="Thursday time"></td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td><input type="text" name="friday-plan" aria-label="Friday plan"></td>
+          <td><input type="text" name="friday-time" aria-label="Friday time"></td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td><input type="text" name="saturday-plan" aria-label="Saturday plan"></td>
+          <td><input type="text" name="saturday-time" aria-label="Saturday time"></td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="notes">
+      <h2>My Notes</h2>
+      <p>I can write reminders or anything I want to remember.</p>
+      <textarea name="notes" rows="5" cols="30" placeholder="Write your notes here"></textarea>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by me while learning HTML.</p>
+  </footer>
+
+</body>
+</html>
 
