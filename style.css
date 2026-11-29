@@ -1,1 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f2fa;
+  color: #302b3d;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 32px 15px 24px;
+  background-color: #6c4ab6;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin: 8px 0 18px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+nav a {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #563a96;
+}
+
+main {
+  width: 100%;
+  max-width: 850px;
+  margin: 24px auto;
+  padding: 0 15px;
+}
+
+section {
+  margin-bottom: 22px;
+  padding: 22px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 3px 10px rgba(45, 35, 65, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #eee8f8;
+  color: #6c4ab6;
+}
+
+form p {
+  margin-bottom: 16px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d8d2e2;
+  border-radius: 6px;
+  background-color: #fcfbfe;
+  font: inherit;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: 2px solid #a88cdd;
+  border-color: #6c4ab6;
+}
+
+input[type="checkbox"] {
+  accent-color: #6c4ab6;
+}
+
+form p:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+form p:has(input[type="checkbox"]) label {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #e7e2ed;
+  text-align: left;
+}
+
+th {
+  background-color: #eee8f8;
+  color: #4a2f7f;
+}
+
+tr:hover {
+  background-color: #faf8fd;
+}
+
+td input[type="text"] {
+  min-width: 90px;
+}
+
+textarea {
+  display: block;
+  resize: vertical;
+}
+
+footer {
+  padding: 18px 15px;
+  color: #6f6a78;
+  text-align: center;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 27px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 7px 5px;
+  }
+
+  td input[type="text"] {
+    min-width: 70px;
+    padding: 7px;
+  }
+}
 
